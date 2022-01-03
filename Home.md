@@ -6,7 +6,7 @@
 | ----------- | ----------- | ----------- | ----------- |
 | Time | Ver | Author | Changes/improvement |
 
-| ## Table of Content |
+| **Table of Content** |
 | ----------- |
 | Introduction |
 | Technical Overview |
