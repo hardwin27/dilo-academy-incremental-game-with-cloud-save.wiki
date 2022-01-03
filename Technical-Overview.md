@@ -1,10 +1,9 @@
-# Technical Overview
 
-## Target System Requirement
+# Target System Requirement
 Platform/OS: Android 4.4 'KitKat' (API level 19)
 RAM: 512MB
 
-## Tools Used
+# Tools Used
 | Users | Tool | Use |
 | ----------- | ----------- | ----------- |
 | Programmer | Unity | Ver 2018.3.3f1 |
