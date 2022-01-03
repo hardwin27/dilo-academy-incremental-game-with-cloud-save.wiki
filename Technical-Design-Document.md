@@ -1,10 +1,12 @@
-# Technical Design Document - Incremental Game
+# Incremental Game
 
 ## Content version history
 
 | Time | Ver | Author | Changes/improvement |
 | ----------- | ----------- | ----------- | ----------- |
 | Time | Ver | Author | Changes/improvement |
+
+## Table of Content
 
 | **Table of Content** |
 | ----------- |
