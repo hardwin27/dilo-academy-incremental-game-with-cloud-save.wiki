@@ -4,7 +4,7 @@
 
 | Time | Ver | Author | Changes/improvement |
 | ----------- | ----------- | ----------- | ----------- |
-| Time | Ver | Author | Changes/improvement |
+| 04-01-2022 | 1.0 | Hardwin | Initial Document |
 
 ## Table of Content
 
