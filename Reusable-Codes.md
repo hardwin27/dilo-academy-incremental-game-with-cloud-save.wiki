@@ -1,0 +1,8 @@
+## User Progression Data Using Firebase Module
+### Description
+Modul ini digunakan untuk menimplementasikan Firebase Storage untuk menyimpan player progression secara online. Module ini dapat membuat save file baru, mengambil save file, dan mengupdate save file secara cloud dari Firebase. Module ini juga dapat membuat, meng-update, dan mengambil save data local bila diperlukan. 
+
+Modul ini terdiri dari sebuah class bernama UserDataManager, terdapat dalam script UserDataManager.cs
+
+### How to Use
+UserDataManager menggunakan class UserProgressData sebagai class untuk data player progression, yang dapat diganti property nya sesuai kebutuhan. Jika ingin mengaambil data player progression, panggil method LoadFromCloud. Method ini akan mencoba mengambil data dari firebase storage yang telas di setting dalam project. Jika tidak ada data dalam cloud, method akan memmbuat data baru yang akan langsung di simpan ke dalam firebase storage. Jika ingin mengambil local data, atau jika tidak dapat terhubung dengan cloud, Method LoadFromLocal akan dipanggil, dimana module akan mengambil save  data secara lokal. Bila tidak ada, method akan membuat save data local baru. Method Save() disediakan jika ingin mengupdate data player progression. Save dapat menerima 1 parameter boolean,  yang mana jika diberi nilai true, module akan mengupdate data progression yang tersimpan di firebase storage, bila tidak, update data progression lokal
