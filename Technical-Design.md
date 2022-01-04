@@ -1,2 +1,2 @@
 ## Class Diagram
-![](https://drive.google.com/file/d/1Enln_aXH6nHrOUWrHimxWlBt8era46TS/view?usp=sharing)
+![](https://user-images.githubusercontent.com/50102007/147994320-7d01231f-4622-493f-a582-6854c19e66ca.png)
